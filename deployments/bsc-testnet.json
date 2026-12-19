@@ -1,0 +1,19 @@
+{
+  "chainId": 97,
+  "contract": "0xcfc7c40a36411af8961d44f23d5c1eacfe692e2b",
+  "deployTx": "0x8d94737a54c8c078a00cbc4c835c7c5efbbd0924cc3c220596714bce68cb0638",
+  "blockNumber": "149389426",
+  "deployer": "0xA2d2051cF3Eb95DB80545b30c554CDD3AD651aa9",
+  "explorer": "https://testnet.bscscan.com/address/0xcfc7c40a36411af8961d44f23d5c1eacfe692e2b",
+  "txExplorer": "https://testnet.bscscan.com/tx/0x8d94737a54c8c078a00cbc4c835c7c5efbbd0924cc3c220596714bce68cb0638",
+  "deployedAt": "2026-12-19T12:59:59.727Z",
+  "sourcify": {
+    "match": "exact_match",
+    "creationMatch": "exact_match",
+    "runtimeMatch": "exact_match",
+    "matchId": "62631830",
+    "verifiedAt": "2026-12-19T13:26:53Z",
+    "url": "https://repo.sourcify.dev/97/0xCFC7C40a36411AF8961D44f23d5C1EAcFe692e2b"
+  },
+  "bscscan": "Sourcify submitted external Etherscan verification (guid sezrgw3juhr1shid8cuwqkijmxvhkzsxtqwycnstkevy3dsq2j); status check requires Etherscan API key, not confirmed via API"
+}

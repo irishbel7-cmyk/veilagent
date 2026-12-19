@@ -1,0 +1,62 @@
+{
+  "chainId": 97,
+  "network": "BNB Smart Chain Testnet",
+  "contract": "0xcfc7c40a36411af8961d44f23d5c1eacfe692e2b",
+  "contractExplorer": "https://testnet.bscscan.com/address/0xcfc7c40a36411af8961d44f23d5c1eacfe692e2b",
+  "deployTx": "0x8d94737a54c8c078a00cbc4c835c7c5efbbd0924cc3c220596714bce68cb0638",
+  "payer": "0xA2d2051cF3Eb95DB80545b30c554CDD3AD651aa9",
+  "payee": {
+    "payAddress": "33bYXJKnjzc8H8H3TLZ5Z417PjSosLmJCL3ntXHy1wLtjcCUtmmPcBVxd1Uak29YHyKwp3n6jHABC8vrqeRRisYcm5gfadWWd8BXnAD3FwXcqaQ6QxThhF538T4nv9erH6x4WMWgtbdjZC2xbWEjq6PUmf3CNWGdj9pTKoQEKPcub1cFEhA7KScn",
+    "payAddressValid": true,
+    "stealthMetaAddress": "0x0259402d52954b944d3a1bf3d3c1225d0933f303007fca1815fdd766e37219f158027a37cc51a56dddb72f477eb126ef8087de959c33d2112499ad0ebd375c0c4e6d"
+  },
+  "invoice": {
+    "id": "0x1cb69c1777d108ed2d9a720fe751dd00c031ded6a8caf24cffbb876c01f533de",
+    "amountTbnb": "0.0001",
+    "amountWei": "100000000000000",
+    "memo": "VeilAgent demo: agent-to-agent private payment (BSC testnet)",
+    "memoHash": "0xb39ec3df969941632cdb2d63bcc9cd676dd0de64c927ad810beecb8113117b14",
+    "expiry": 1800278141
+  },
+  "createInvoice": {
+    "txHash": "0xac648624b08f2a4b043f7bee19fb44d0d72e61487cefea474e9003d466b33e1e",
+    "blockNumber": "149391529",
+    "gasUsed": "227189",
+    "explorer": "https://testnet.bscscan.com/tx/0xac648624b08f2a4b043f7bee19fb44d0d72e61487cefea474e9003d466b33e1e"
+  },
+  "payInvoice": {
+    "txHash": "0xa50c1e7e36467687ce9d9b494e9fda85ee06d516158e52a0202c3fafa9ca6644",
+    "blockNumber": "149391541",
+    "gasUsed": "74301",
+    "stealthAddress": "0x25e2ba635dda8ac1141b19aafd7aad3031058462",
+    "explorer": "https://testnet.bscscan.com/tx/0xa50c1e7e36467687ce9d9b494e9fda85ee06d516158e52a0202c3fafa9ca6644",
+    "stealthExplorer": "https://testnet.bscscan.com/address/0x25e2ba635dda8ac1141b19aafd7aad3031058462"
+  },
+  "scan": {
+    "fromBlock": "149389426",
+    "announcementsScanned": 1,
+    "found": [
+      {
+        "stealthAddress": "0x25e2ba635dda8ac1141b19aafd7aad3031058462",
+        "balanceTbnb": "0.0001",
+        "txHash": "0xa50c1e7e36467687ce9d9b494e9fda85ee06d516158e52a0202c3fafa9ca6644",
+        "blockNumber": "149391541"
+      }
+    ]
+  },
+  "balances": {
+    "payerAfterTbnb": "0.0002755475",
+    "stealthAfterTbnb": "0.0001"
+  },
+  "checks": {
+    "createTxSuccess": true,
+    "payTxSuccess": true,
+    "stealthBalanceExact": true,
+    "scanFoundPayment": true,
+    "scanBalanceMatches": true,
+    "invoiceMarkedPaid": true,
+    "invoiceStealthPaidToMatches": true
+  },
+  "verifiedAt": "2026-12-19T13:26:40.663Z",
+  "note": "Real BSC testnet transactions. Stealth rail: receiver unlinkable to meta-address; sender+amount visible. Amount privacy = AnomaPay shielded path (backend access pending, see docs/SPIKE-ANOMA.md). Scan RPC: bsc-testnet-rpc.publicnode.com (Binance data-seed rejects eth_getLogs)."
+}
