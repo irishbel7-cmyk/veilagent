@@ -1,0 +1,15 @@
+# secrets — never commit
+key/
+*.pem
+.env
+veil-identity.json
+veil-ledger.json
+*-identity.json
+# deps / build
+node_modules/
+build/forge-out/
+cache/
+out/
+# misc
+.DS_Store
+*.log

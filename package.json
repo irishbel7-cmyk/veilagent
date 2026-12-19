@@ -1,0 +1,35 @@
+{
+  "name": "veilagent",
+  "version": "0.3.0",
+  "description": "VeilAgent \u2014 private payments for AI agents on BNB Chain (AnomaPay identity + ERC-5564 stealth receipts on BSC testnet)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test:stealth": "node test/stealth.test.ts",
+    "test:web": "node test/web-stealth.test.mjs",
+    "test:contracts": "~/.foundry/bin/forge test",
+    "test": "node test/stealth.test.ts && node test/web-stealth.test.mjs && ~/.foundry/bin/forge test",
+    "veil": "node src/cli.ts",
+    "deploy:testnet": "node scripts/deploy.ts",
+    "web": "python3 -m http.server 4173 --directory web",
+    "demo": "node scripts/demo-flow.ts",
+    "verify:demo": "node scripts/verify-demo.ts",
+    "verify:sourcify": "node scripts/verify-sourcify.ts"
+  },
+  "keywords": [
+    "bnb-chain",
+    "privacy",
+    "anoma",
+    "anomapay",
+    "erc-5564",
+    "stealth-address",
+    "ai-agents",
+    "payments"
+  ],
+  "author": "Chairul Amri (Ayvania Lawyers)",
+  "license": "MIT",
+  "dependencies": {
+    "@anomaorg/anoma-app-sdk": "^2.0.1",
+    "viem": "^2.58.14"
+  }
+}
